@@ -1,38 +1,16 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+.app { max-width: 900px; margin: 0 auto; padding: 24px 16px; }
+.layout { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; }
+form { flex: 1 1 320px; }
+.field { margin: 0 0 16px; padding: 0; border: 0; }
+.field > label, legend { display: block; font-weight: 600; margin-bottom: 4px; }
+input:not([type='radio']), select, textarea { width: 100%; padding: 8px; border: 1px solid #8795a8; border-radius: 6px; font: inherit; }
+.radio { margin-right: 16px; }
+.error { color: #a61b1b; margin: 4px 0 0; }
+.count { color: #536173; margin: 4px 0 0; text-align: right; }
+.thumb { width: 96px; height: 96px; object-fit: cover; border-radius: 50%; margin-top: 8px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.tags li { background: #e6f2ee; color: #14613f; padding: 2px 10px; border-radius: 6px; }
+.tags button { border: 0; background: none; color: inherit; cursor: pointer; font: inherit; }
+.save { padding: 10px 20px; border: 0; border-radius: 6px; background: #1f4e8c; color: #fff; font: inherit; cursor: pointer; }
+.preview { flex: 1 1 280px; background: #fff; border: 1px solid #d5dce6; border-radius: 16px; padding: 24px; overflow-wrap: anywhere; }
+.preview img { width: 120px; height: 120px; object-fit: cover; border-radius: 50%; }
