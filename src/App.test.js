@@ -1,7 +1,8 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import App from './App';
 
-const type = (label, value) => fireEvent.change(screen.getByLabelText(label), { target: { value } });
+// The profile form comes first; the hidden wizard has a "Name" field too.
+const type = (label, value) => fireEvent.change(screen.getAllByLabelText(label)[0], { target: { value } });
 const save = () => fireEvent.click(screen.getByRole('button', { name: 'Save profile' }));
 
 test('blocks an empty or invalid form', () => {
