@@ -1,17 +1,28 @@
 import { useState } from 'react';
 import ProfileForm from './components/ProfileForm';
 import ProfilePreview from './components/ProfilePreview';
+import RegistrationWizard from './components/RegistrationWizard';
 import './App.css';
 
 function App() {
   const [profile, setProfile] = useState(null);
 
+  const [view, setView] = useState('profile');
+
   return (
     <main className="app">
-      <h1>Student Profile Editor</h1>
-      <div className="layout">
+      <nav className="tabs" aria-label="Exercises">
+        <button type="button" aria-pressed={view === 'profile'} onClick={() => setView('profile')}>Profile editor</button>
+        <button type="button" aria-pressed={view === 'wizard'} onClick={() => setView('wizard')}>Registration wizard</button>
+      </nav>
+      <h1>{view === 'profile' ? 'Student Profile Editor' : 'Multi-Step Registration'}</h1>
+      {/* Both stay mounted so switching tabs keeps what was typed. */}
+      <div className="layout" hidden={view !== 'profile'}>
         <ProfileForm onSave={setProfile} />
         {profile && <ProfilePreview profile={profile} />}
+      </div>
+      <div hidden={view !== 'wizard'}>
+        <RegistrationWizard />
       </div>
     </main>
   );

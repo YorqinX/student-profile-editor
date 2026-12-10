@@ -14,3 +14,15 @@ input:not([type='radio']), select, textarea { width: 100%; padding: 8px; border:
 .save { padding: 10px 20px; border: 0; border-radius: 6px; background: #1f4e8c; color: #fff; font: inherit; cursor: pointer; }
 .preview { flex: 1 1 280px; background: #fff; border: 1px solid #d5dce6; border-radius: 16px; padding: 24px; overflow-wrap: anywhere; }
 .preview img { width: 120px; height: 120px; object-fit: cover; border-radius: 50%; }
+.layout[hidden] { display: none; }
+.tabs { display: flex; gap: 8px; }
+.tabs button { padding: 8px 14px; border: 1px solid #1f4e8c; border-radius: 6px; background: #fff; color: #1f4e8c; font: inherit; cursor: pointer; }
+.tabs button[aria-pressed='true'] { background: #1f4e8c; color: #fff; }
+.progress { display: flex; gap: 6px; margin-bottom: 16px; }
+.progress span { flex: 1; height: 8px; border-radius: 4px; background: #d5dce6; }
+.progress span.on { background: #0e7c8c; }
+.actions { display: flex; gap: 12px; }
+.save:disabled { background: #9aa8bd; cursor: not-allowed; }
+input[type='checkbox'] { width: auto !important; margin-right: 6px; }
+input[aria-invalid='true'] { border-color: #a61b1b !important; }
+.radio { display: inline-block; }
