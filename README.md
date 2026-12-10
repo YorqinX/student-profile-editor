@@ -6,3 +6,5 @@ React forms: a student profile editor (validation, photo preview, bio counter, s
 npm install
 npm start
 ```
+
+All of this is Week 13, Monday class. Practice exercises are in `src/components/Week13MondayExercises.js`.

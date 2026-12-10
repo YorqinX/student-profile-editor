@@ -26,3 +26,4 @@ input:not([type='radio']), select, textarea { width: 100%; padding: 8px; border:
 input[type='checkbox'] { width: auto !important; margin-right: 6px; }
 input[aria-invalid='true'] { border-color: #a61b1b !important; }
 .radio { display: inline-block; }
+.exercises { max-width: 480px; }
